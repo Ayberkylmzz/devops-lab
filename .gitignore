@@ -1,0 +1,31 @@
+# Kişisel notlar ve Claude talimatları (sadece bu bilgisayarda kalır)
+CLAUDE.md
+ROADMAP.md
+
+# Gizli bilgiler: şifreler, anahtarlar, ortam değişkenleri
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# macOS'un klasörlere bıraktığı sistem dosyası
+.DS_Store
+
+# Editör ayarları
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node.js
+node_modules/
+
+# Terraform (state dosyaları gerçek altyapı bilgisi ve gizli değerler içerebilir)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
